@@ -1,128 +1,82 @@
-<div>
-  <img style="width: 100%" src="https://capsule-render.vercel.app/api?type=waving&height=101&section=header&reversal=false&fontSize=70&fontColor=FFFFFF&fontAlign=50&fontAlignY=50&stroke=-&descSize=20&descAlign=50&descAlignY=50&color=gradient"  />
-</div>
+# Ahmad Youssef Abu Hassan
 
-###
+&lt;p align="center"&gt;
+  &lt;img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:020617,50:0B3B72,100:00BFFF&amp;height=150&amp;section=header&amp;text=Ahmad%20Youssef%20Abu%20Hassan&amp;fontSize=34&amp;fontColor=FFFFFF&amp;fontAlignY=38&amp;desc=.NET%20Backend%20Developer&amp;descAlignY=62&amp;descSize=18" width="100%" alt="Ahmad Youssef Abu Hassan - .NET Backend Developer banner" /&gt;
+&lt;/p&gt;
 
-<h1 align="center">Hi, I’m Ahmad Abo Hassan 👋</h1>
+&lt;p align="center"&gt;
+  &lt;img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;size=18&amp;duration=2600&amp;pause=900&amp;color=00BFFF&amp;center=true&amp;vCenter=true&amp;width=900&amp;lines=public+class+Ahmad+%7B;public+string+Role+%3D+%22.NET+Backend+Developer%22%3B;public+string+Stack+%3D+%22C%23+%7C+ASP.NET+Core%22%3B;public+string+Architecture+%3D+%22Clean+Architecture%22%3B;public+string+Goal+%3D+%22Build+scalable+backend+systems%22%3B;%7D" alt="Animated C# code introduction" /&gt;
+&lt;/p&gt;
 
-###
+&lt;p align="center"&gt;
+  &lt;b&gt;Building reliable APIs and maintainable backend systems with .NET.&lt;/b&gt;
+&lt;/p&gt;
 
-<p align="left">I am a passionate <b>Back-End Developer</b> focused on building high-quality, scalable applications. My expertise lies in <b>ASP.NET Core Web API</b>, implementing advanced architectural patterns like <b>Clean Architecture</b> and <b>Domain-Driven Design (DDD)</b> to ensure robust and maintainable software.</p>
+&lt;p align="center"&gt;
+  &lt;a href="https://github.com/ahmadyoussefabuhassan"&gt;GitHub&lt;/a&gt; •
+  &lt;a href="https://t.me/AhmadYoussefAbohassan"&gt;Telegram&lt;/a&gt;
+&lt;/p&gt;
 
-###
+---
 
-<h2 align="left">🎯 Technical Skills</h2>
+## About Me
 
-###
+I'm a backend developer focused on building RESTful APIs and backend applications using **C#**, **ASP.NET Core**, and **SQL Server**. I enjoy designing maintainable software, applying clean architectural patterns, and building secure systems with clear separation of responsibilities.
 
-<h3 align="left">🛠️ Programming & Core Concepts</h3>
-<p align="left">
-- <b>C# & C++</b> (Advanced OOP, SOLID Principles)<br>
-- <b>Design Patterns:</b> Repository, Unit of Work, Singleton, etc.<br>
-- <b>Software Architecture:</b> Clean Architecture, Layered Architecture, DDD<br>
-- <b>CQRS & MediatR:</b> Decoupling commands and queries for scalable systems<br>
-- <b>Testing:</b> Unit Testing (XUnit/NUnit)
-</p>
+- Backend development with ASP.NET Core Web API and .NET 8.
+- Application architecture with Clean Architecture, CQRS, and MediatR.
+- Data access with Entity Framework Core, SQL Server, ADO.NET, and LINQ.
+- Authentication and access control with ASP.NET Core Identity and JWT.
+- API documentation and testing with Swagger / OpenAPI and Postman.
 
-###
+## Tech Stack
 
-<h3 align="left">💻 Web API Development</h3>
-<p align="left">
-- <b>ASP.NET Core Web API</b><br>
-- <b>Pipeline Behaviors:</b> Custom Logging, Validation, and Performance Behaviors<br>
-- <b>Real-time:</b> SignalR<br>
-- <b>Security:</b> Identity Framework, JWT (JSON Web Tokens)<br>
-- <b>Validation:</b> FluentValidation
-</p>
+&lt;p align="center"&gt;
+  &lt;img src="https://skillicons.dev/icons?i=cs,cpp,dotnet,visualstudio,sqlserver,redis,git,github,azure,docker" alt="C sharp, C plus plus, .NET, Visual Studio, SQL Server, Redis, Git, GitHub, Azure and Docker" /&gt;
+&lt;/p&gt;
 
-###
+**Core technologies:** C#, C++, .NET 8, ASP.NET Core Web API, Entity Framework Core, SQL Server, ADO.NET, LINQ, JWT, ASP.NET Core Identity, CQRS, MediatR, SignalR, Swagger.
 
-<h3 align="left">🗄️ Databases & Caching</h3>
-<p align="left">
-- <b>SQL Server:</b> Advanced Querying & Database Design<br>
-- <b>Entity Framework Core:</b> Code First & DB First, LINQ<br>
-- <b>Redis:</b> High-performance Distributed Caching<br>
-- <b>ADO.NET:</b> For low-level database operations
-</p>
+## Featured Projects
 
-###
+### [Learnova — E-Learning Backend](https://github.com/ahmadyoussefabuhassan/E-Learning)
+A learning platform backend built with **.NET 8** and **Clean Architecture**. It includes CQRS with MediatR, role-based access, course subscriptions, notifications, email-based password recovery, and protected video delivery.
 
-<h2 align="left">🚀 Featured Projects</h2>
+**Technologies:** .NET 8 · Clean Architecture · CQRS/MediatR · EF Core · SQL Server · JWT · SignalR
 
-###
+### [Bazar — C2C Marketplace API](https://github.com/ahmadyoussefabuhassan/Bazar)
+A marketplace REST API for listing and discovering new or used products, with user authentication, product image uploads, categories, search filters, and a chat assistant.
 
-<h3 align="left">🎓 <a href="https://github.com/ahmadyoussefabuhassan/E-Learning">E-Learning System</a></h3>
-<p align="left">
-A comprehensive platform built with <b>Clean Architecture</b>. It implements <b>CQRS with MediatR</b> and <b>Pipeline Behaviors</b> for cross-cutting concerns like logging and validation. This is my most advanced architectural implementation.
-</p>
+**Technologies:** ASP.NET Core 8 · SQL Server · Entity Framework Core · Identity/JWT · Swagger
 
-###
+### [Social Platform API](https://github.com/ahmadyoussefabuhassan/SocialPlatform)
+A social networking API with user management, posts and comments, role-based access, and token revocation and account-ban workflows.
 
-<h3 align="left">📱 <a href="https://github.com/ahmadyoussefabuhassan/SocialPlatform">Social Platform API</a></h3>
-<p align="left">
-A robust API for social networking. It features secure <b>JWT Authentication</b> and <b>SignalR</b> for real-time updates and notifications.
-</p>
+**Technologies:** ASP.NET Core 8 · Clean Architecture · SQL Server · Entity Framework Core · JWT · Middleware
 
-###
+### [Clinic Management System](https://github.com/ahmadyoussefabuhassan/Clinic-System)
+A Windows desktop application for clinic administration, doctor and patient records, appointment tracking, and internal requests.
 
-<h3 align="left">🏥 <a href="https://github.com/ahmadyoussefabuhassan/Clinic-System">Clinic Management System</a></h3>
-<p align="left">
-A professional Windows application developed using <b>C#</b> and <b>ADO.NET</b>, focusing on efficient data management and a smooth user experience for healthcare providers.
-</p>
+**Technologies:** C# · Windows Forms · .NET Framework · SQL Server · ADO.NET · LINQ
 
-###
+### [System Management](https://github.com/ahmadyoussefabuhassan/SystemManagement)
+A desktop task management application with manager and employee workflows, task assignment, status tracking, and department management.
 
-<h2 align="left">🛠️ Tools & Hosting</h2>
-<p align="left">
-- <b>Git & GitHub:</b> Version Control<br>
-- <b>Docker:</b> Containerization<br>
-- <b>Azure:</b> Cloud Hosting & Deployment<br>
-- <b>Postman & Swagger:</b> API Testing & Documentation
-</p>
+**Technologies:** C# · .NET Framework · SQL Server · ADO.NET · LINQ
 
-###
+### [Library Management System](https://github.com/ahmadyoussefabuhassan/LIBRARY)
+An introductory C# console project built to practice programming fundamentals, control flow, and functions.
 
-<div align="center">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg" height="40" alt="csharp logo"  />
-  <img width="15" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/dotnetcore/dotnetcore-original.svg" height="40" alt="dotnetcore logo"  />
-  <img width="15" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/microsoftsqlserver/microsoftsqlserver-plain-wordmark.svg" height="40" alt="sql logo"  />
-  <img width="15" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/redis/redis-original.svg" height="40" alt="redis logo"  />
-  <img width="15" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="40" alt="git logo"  />
-  <img width="15" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/azure/azure-original.svg" height="40" alt="azure logo"  />
-</div>
+## What I'm Working Toward
 
-###
+- Designing clean, secure, and scalable backend services.
+- Improving API architecture, database design, and automated testing.
+- Building practical applications with maintainable code.
 
-<h2 align="left">📬 Get in Touch</h2>
+---
 
-###
+&lt;p align="center"&gt;
+  &lt;img src="https://komarev.com/ghpvc/?username=ahmadyoussefabuhassan&amp;style=flat-square&amp;color=0ea5e9" alt="Profile views" /&gt;
+&lt;/p&gt;
 
-<div align="center">
-  <a href="https://www.facebook.com/ahmad.abo.hassan.284226" target="_blank">
-    <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/facebook/default.svg" width="53" height="33" alt="facebook logo"  />
-  </a>
-  <a href="https://t.me/AhmadYoussefAbohassan" target="_blank">
-    <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/telegram/default.svg" width="53" height="33" alt="telegram logo"  />
-  </a>
-  <a href="https://wa.me/qr/3GZPZNT6YVTFA1" target="_blank">
-    <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/whatsapp/default.svg" width="53" height="33" alt="whatsapp logo"  />
-  </a>
-</div>
-
-###
-
-<div align="center">
-  <img src="https://visitor-badge.laobi.icu/badge?page_id=ahmadyoussefabuhassan.ahmadyoussefabuhassan&"  />
-</div>
-
-###
-
-<div>
-  <img style="width: 100%" src="https://capsule-render.vercel.app/api?type=waving&height=101&section=footer&reversal=false&fontSize=70&fontColor=FFFFFF&fontAlign=50&fontAlignY=50&stroke=-&descSize=20&descAlign=50&descAlignY=50&color=gradient"  />
-</div>
+&lt;p align="center"&gt;&lt;i&gt;Thanks for visiting my profile!&lt;/i&gt;&lt;/p&gt;
