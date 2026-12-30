@@ -1,26 +1,36 @@
 # Ahmad Youssef Abu Hassan
 
-![Profile banner](https://capsule-render.vercel.app/api?type=waving&color=0:020617,50:0B3B72,100:00BFFF&height=180&section=header&text=Ahmad%20Youssef%20Abu%20Hassan&fontSize=34&fontColor=FFFFFF&fontAlignY=38&desc=.NET%20Backend%20Developer&descAlignY=65&descSize=18)
+![Developer portfolio banner](https://capsule-render.vercel.app/api?type=waving&color=0:020617,35:082F49,70:0B3B72,100:0284C7&height=210&section=header&text=AHMAD%20YOUSSEF%20ABU%20HASSAN&fontSize=34&fontColor=F8FAFC&fontAlignY=38&desc=.NET%20BACKEND%20DEVELOPER%20%7C%20ASP.NET%20CORE%20%7C%20C%23&descAlignY=62&descSize=16)
 
-![Animated C# introduction](https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=2600&pause=900&color=00BFFF&center=true&vCenter=true&width=900&lines=public+class+Ahmad+%7B;public+string+Role+%3D+%22.NET+Backend+Developer%22%3B;public+string+Stack+%3D+%22C%23+%7C+ASP.NET+Core%22%3B;public+string+Architecture+%3D+%22Clean+Architecture%22%3B;public+string+Goal+%3D+%22Build+scalable+backend+systems%22%3B;%7D)
+![Animated C sharp introduction](https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=2600&pause=850&color=38BDF8&center=true&vCenter=true&width=900&lines=Building+reliable+backend+systems.;Designing+clean+and+maintainable+APIs.;C%23+%7C+.NET+8+%7C+ASP.NET+Core;Clean+Architecture+%7C+CQRS+%7C+SQL+Server)
 
-**Building reliable APIs and maintainable backend systems with .NET.**
-
-[GitHub](https://github.com/ahmadyoussefabuhassan) · [Telegram](https://t.me/AhmadYoussefAbohassan)
+![GitHub](https://img.shields.io/badge/GitHub-ahmadyoussefabuhassan-0F172A?style=for-the-badge&logo=github)
+[![Telegram](https://img.shields.io/badge/Telegram-Contact-0284C7?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/AhmadYoussefAbohassan)
 
 ---
 
-## About Me
+## 👨‍💻 About Me
 
-I'm a backend developer focused on building RESTful APIs and backend applications using **C#**, **ASP.NET Core**, and **SQL Server**. I enjoy designing maintainable software, applying clean architectural patterns, and building secure systems with clear separation of responsibilities.
+I'm a **.NET Backend Developer** focused on building RESTful APIs and backend applications with **C#**, **ASP.NET Core**, and **SQL Server**. I care about clean code, clear boundaries between application layers, secure authentication, and maintainable solutions.
 
-- Backend development with ASP.NET Core Web API and .NET.
-- Application architecture with Clean Architecture, CQRS, and MediatR.
-- Data access with Entity Framework Core, SQL Server, ADO.NET, and LINQ.
-- Authentication and access control with ASP.NET Core Identity and JWT.
-- API documentation and testing with Swagger / OpenAPI and Postman.
+My work and learning focus on:
+- Building backend services and REST APIs with ASP.NET Core.
+- Applying Clean Architecture, SOLID principles, CQRS, and MediatR where they fit.
+- Designing relational data models and working with EF Core and SQL Server.
+- Implementing authentication and authorization with Identity and JWT.
+- Documenting APIs and developer workflows clearly.
 
-## Tech Stack
+## 🧰 Technical Skills
+
+| Area | Tools and Technologies |
+|---|---|
+| Languages | C#, C++ |
+| Backend | .NET 8, ASP.NET Core Web API, REST |
+| Architecture | Clean Architecture, Layered Architecture, CQRS, MediatR, SOLID |
+| Data | SQL Server, Entity Framework Core, ADO.NET, LINQ |
+| Security | ASP.NET Core Identity, JWT, role-based authorization |
+| API & Testing Tools | Swagger / OpenAPI, Postman |
+| Other | SignalR, Redis, Git, GitHub, Visual Studio |
 
 ![C#](https://img.shields.io/badge/C%23-239120?logo=csharp&logoColor=white)
 ![.NET](https://img.shields.io/badge/.NET-512BD4?logo=dotnet&logoColor=white)
@@ -30,34 +40,33 @@ I'm a backend developer focused on building RESTful APIs and backend application
 ![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white)
 
-## Featured Projects
+## 🚀 Featured Projects
 
-### [Learnova — E-Learning Backend](https://github.com/ahmadyoussefabuhassan/E-Learning)
-Education platform backend built with .NET 8 and Clean Architecture, featuring CQRS/MediatR, role-based access, course and subscription workflows, notifications, and protected video delivery.
+| Project | Description | Main Technologies |
+|---|---|---|
+| [Learnova — E-Learning](https://github.com/ahmadyoussefabuhassan/E-Learning) | Education backend for courses, lessons, subscriptions, notifications and protected media. | .NET 8, Clean Architecture, CQRS, EF Core, SignalR |
+| [Bazar — Marketplace API](https://github.com/ahmadyoussefabuhassan/Bazar) | C2C marketplace backend with product listings, categories, filters, profiles and a chat endpoint. | .NET 8, ASP.NET Core, Identity, JWT, SQL Server |
+| [Social Platform API](https://github.com/ahmadyoussefabuhassan/SocialPlatform) | Social backend with accounts, posts, comments, JWT sessions and moderation workflows. | .NET 8, EF Core, Identity, JWT |
+| [EduCore](https://github.com/ahmadyoussefabuhassan/EduCore) | Reusable education backend core organized into Domain, Application and Infrastructure libraries. | .NET 8, MediatR, FluentValidation, EF Core, Redis |
+| [Clinic Management](https://github.com/ahmadyoussefabuhassan/Clinic-System) | Archived Windows desktop clinic-management project. | C#, Windows Forms, SQL Server (archive contents need extraction) |
+| [System Management](https://github.com/ahmadyoussefabuhassan/SystemManagement) | Windows Forms task-management app with manager and employee workflows. | C#, .NET Framework 4.7.2, SQL Server |
+| [Turn-Based Combat](https://github.com/ahmadyoussefabuhassan/Turn-BasedCombatSystem) | Console combat simulation demonstrating OOP and turn management. | C#, .NET 8 |
+| [Library Console App](https://github.com/ahmadyoussefabuhassan/LIBRARY) | Introductory console project for practicing programming fundamentals. | C#, .NET Framework 4.7.2 |
 
-### [Bazar — Marketplace API](https://github.com/ahmadyoussefabuhassan/Bazar)
-C2C marketplace REST API for product listings, images, categories, filtering, authentication, and marketplace assistant features.
+## 🏗️ Engineering Approach
 
-### [Social Platform API](https://github.com/ahmadyoussefabuhassan/SocialPlatform)
-Social networking API with account management, posts, comments, JWT-based authentication, token revocation, and moderation workflows.
+- Prefer readable, maintainable code over unnecessary complexity.
+- Keep business logic separated from presentation and infrastructure concerns.
+- Validate input and enforce authorization at the appropriate application boundary.
+- Keep credentials and environment-specific configuration outside source control.
+- Treat documentation and reproducible setup as part of the software.
 
-### [EduCore — Education Backend Core](https://github.com/ahmadyoussefabuhassan/EduCore)
-.NET backend core organized into Domain, Application, and Infrastructure projects.
+## 📊 GitHub Overview
 
-### [Clinic Management System](https://github.com/ahmadyoussefabuhassan/Clinic-System)
-C# Windows Forms application for clinic administration, doctors, patients, and appointments.
+![GitHub stats](https://github-readme-stats.vercel.app/api?username=ahmadyoussefabuhassan&show_icons=true&hide_border=true&bg_color=0D1117&title_color=38BDF8&text_color=CBD5E1&icon_color=38BDF8)
 
-### [Task Management System](https://github.com/ahmadyoussefabuhassan/SystemManagement)
-C# desktop task management application with manager and employee workflows.
-
-### [Turn-Based Combat System](https://github.com/ahmadyoussefabuhassan/Turn-BasedCombatSystem)
-C# console project demonstrating object-oriented design and linked-list-based turn management.
-
-### [Library Management System](https://github.com/ahmadyoussefabuhassan/LIBRARY)
-Introductory C# console project for practicing programming fundamentals.
+![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=ahmadyoussefabuhassan&layout=compact&hide_border=true&bg_color=0D1117&title_color=38BDF8&text_color=CBD5E1)
 
 ---
 
-![Profile views](https://komarev.com/ghpvc/?username=ahmadyoussefabuhassan&style=flat-square&color=0ea5e9)
-
-*Thanks for visiting my profile!*
+*Thanks for visiting my profile. Feel free to explore the repositories.*
