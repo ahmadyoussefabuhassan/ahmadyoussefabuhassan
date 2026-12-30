@@ -1,54 +1,128 @@
-# Ahmad Youssef Abo Hasan
+<div>
+  <img style="width: 100%" src="https://capsule-render.vercel.app/api?type=waving&height=101&section=header&reversal=false&fontSize=70&fontColor=FFFFFF&fontAlign=50&fontAlignY=50&stroke=-&descSize=20&descAlign=50&descAlignY=50&color=gradient"  />
+</div>
 
-![Ahmad Youssef Abo Hasan | .NET Backend Developer](https://capsule-render.vercel.app/api?type=rect&color=0:141219,100:302A3B&height=175&section=header&text=Ahmad%20Youssef%20Abo%20Hasan&fontSize=37&fontColor=F5F3F7&fontAlignY=42&desc=.NET%20BACKEND%20DEVELOPER%20%7C%20C%23%20%7C%20ASP.NET%20CORE&descAlignY=72&descSize=14)
+###
 
-**Building reliable backend applications with C# and ASP.NET Core.**
+<h1 align="center">Hi, I’m Ahmad Abo Hassan 👋</h1>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-6D5B8C?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ahmad-youssef-abo-hasan-59b5723a0/)
-[![GitHub](https://img.shields.io/badge/GitHub-Profile-34313A?style=flat-square&logo=github&logoColor=white)](https://github.com/ahmadyoussefabuhassan)
+###
 
----
+<p align="left">I am a passionate <b>Back-End Developer</b> focused on building high-quality, scalable applications. My expertise lies in <b>ASP.NET Core Web API</b>, implementing advanced architectural patterns like <b>Clean Architecture</b> and <b>Domain-Driven Design (DDD)</b> to ensure robust and maintainable software.</p>
 
-## About
+###
 
-I'm a .NET Backend Developer focused on designing and building clean, secure, and maintainable APIs. I enjoy solving backend problems, structuring applications clearly, and working with databases and reliable service integrations.
+<h2 align="left">🎯 Technical Skills</h2>
 
-## Tech Stack
+###
 
-| Area | Technologies |
-|---|---|
-| **Language** | C# |
-| **Backend** | .NET 8, ASP.NET Core Web API |
-| **Architecture** | Clean Architecture, CQRS, MediatR, SOLID |
-| **Data** | SQL Server, Entity Framework Core, ADO.NET, LINQ |
-| **Security** | ASP.NET Core Identity, JWT, Role-Based Authorization |
-| **Tools** | Git, GitHub, Visual Studio, Swagger, Postman |
-| **Additional** | SignalR, Redis, FluentValidation |
+<h3 align="left">🛠️ Programming & Core Concepts</h3>
+<p align="left">
+- <b>C# & C++</b> (Advanced OOP, SOLID Principles)<br>
+- <b>Design Patterns:</b> Repository, Unit of Work, Singleton, etc.<br>
+- <b>Software Architecture:</b> Clean Architecture, Layered Architecture, DDD<br>
+- <b>CQRS & MediatR:</b> Decoupling commands and queries for scalable systems<br>
+- <b>Testing:</b> Unit Testing (XUnit/NUnit)
+</p>
 
-![C Sharp](https://img.shields.io/badge/C%23-6D5B8C?style=flat-square&logo=csharp&logoColor=white)
-![.NET](https://img.shields.io/badge/.NET-6D5B8C?style=flat-square&logo=dotnet&logoColor=white)
-![ASP.NET Core](https://img.shields.io/badge/ASP.NET%20Core-6D5B8C?style=flat-square&logo=dotnet&logoColor=white)
-![SQL Server](https://img.shields.io/badge/SQL%20Server-34313A?style=flat-square&logo=microsoftsqlserver&logoColor=white)
-![Entity Framework Core](https://img.shields.io/badge/Entity%20Framework%20Core-34313A?style=flat-square)
-![Git](https://img.shields.io/badge/Git-34313A?style=flat-square&logo=git&logoColor=white)
+###
 
-## What I Value
+<h3 align="left">💻 Web API Development</h3>
+<p align="left">
+- <b>ASP.NET Core Web API</b><br>
+- <b>Pipeline Behaviors:</b> Custom Logging, Validation, and Performance Behaviors<br>
+- <b>Real-time:</b> SignalR<br>
+- <b>Security:</b> Identity Framework, JWT (JSON Web Tokens)<br>
+- <b>Validation:</b> FluentValidation
+</p>
 
-- **Clean Code** — simple, readable implementation and clear responsibilities.
-- **Good Architecture** — modular design and separation of concerns.
-- **Reliable Data** — consistent database models and efficient data access.
-- **Security** — authentication and authorization built into the design.
-- **Quality** — validation, logging, documentation, and testing.
+###
 
-## Selected Projects
+<h3 align="left">🗄️ Databases & Caching</h3>
+<p align="left">
+- <b>SQL Server:</b> Advanced Querying & Database Design<br>
+- <b>Entity Framework Core:</b> Code First & DB First, LINQ<br>
+- <b>Redis:</b> High-performance Distributed Caching<br>
+- <b>ADO.NET:</b> For low-level database operations
+</p>
 
-| Project | Description |
-|---|---|
-| [Learnova / E-Learning](https://github.com/ahmadyoussefabuhassan/E-Learning) | Education platform backend built with .NET 8. |
-| [Bazar](https://github.com/ahmadyoussefabuhassan/Bazar) | Customer-to-customer marketplace API. |
-| [SocialPlatform](https://github.com/ahmadyoussefabuhassan/SocialPlatform) | Social platform API with account and content workflows. |
-| [EduCore](https://github.com/ahmadyoussefabuhassan/EduCore) | Reusable education backend core and class libraries. |
+###
 
----
+<h2 align="left">🚀 Featured Projects</h2>
 
-*Thanks for visiting. Feel free to explore my projects.*
+###
+
+<h3 align="left">🎓 <a href="https://github.com/ahmadyoussefabuhassan/E-Learning">E-Learning System</a></h3>
+<p align="left">
+A comprehensive platform built with <b>Clean Architecture</b>. It implements <b>CQRS with MediatR</b> and <b>Pipeline Behaviors</b> for cross-cutting concerns like logging and validation. This is my most advanced architectural implementation.
+</p>
+
+###
+
+<h3 align="left">📱 <a href="https://github.com/ahmadyoussefabuhassan/SocialPlatform">Social Platform API</a></h3>
+<p align="left">
+A robust API for social networking. It features secure <b>JWT Authentication</b> and <b>SignalR</b> for real-time updates and notifications.
+</p>
+
+###
+
+<h3 align="left">🏥 <a href="https://github.com/ahmadyoussefabuhassan/Clinic-System">Clinic Management System</a></h3>
+<p align="left">
+A professional Windows application developed using <b>C#</b> and <b>ADO.NET</b>, focusing on efficient data management and a smooth user experience for healthcare providers.
+</p>
+
+###
+
+<h2 align="left">🛠️ Tools & Hosting</h2>
+<p align="left">
+- <b>Git & GitHub:</b> Version Control<br>
+- <b>Docker:</b> Containerization<br>
+- <b>Azure:</b> Cloud Hosting & Deployment<br>
+- <b>Postman & Swagger:</b> API Testing & Documentation
+</p>
+
+###
+
+<div align="center">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg" height="40" alt="csharp logo"  />
+  <img width="15" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/dotnetcore/dotnetcore-original.svg" height="40" alt="dotnetcore logo"  />
+  <img width="15" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/microsoftsqlserver/microsoftsqlserver-plain-wordmark.svg" height="40" alt="sql logo"  />
+  <img width="15" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/redis/redis-original.svg" height="40" alt="redis logo"  />
+  <img width="15" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="40" alt="git logo"  />
+  <img width="15" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/azure/azure-original.svg" height="40" alt="azure logo"  />
+</div>
+
+###
+
+<h2 align="left">📬 Get in Touch</h2>
+
+###
+
+<div align="center">
+  <a href="https://www.facebook.com/ahmad.abo.hassan.284226" target="_blank">
+    <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/facebook/default.svg" width="53" height="33" alt="facebook logo"  />
+  </a>
+  <a href="https://t.me/AhmadYoussefAbohassan" target="_blank">
+    <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/telegram/default.svg" width="53" height="33" alt="telegram logo"  />
+  </a>
+  <a href="https://wa.me/qr/3GZPZNT6YVTFA1" target="_blank">
+    <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/whatsapp/default.svg" width="53" height="33" alt="whatsapp logo"  />
+  </a>
+</div>
+
+###
+
+<div align="center">
+  <img src="https://visitor-badge.laobi.icu/badge?page_id=ahmadyoussefabuhassan.ahmadyoussefabuhassan&"  />
+</div>
+
+###
+
+<div>
+  <img style="width: 100%" src="https://capsule-render.vercel.app/api?type=waving&height=101&section=footer&reversal=false&fontSize=70&fontColor=FFFFFF&fontAlign=50&fontAlignY=50&stroke=-&descSize=20&descAlign=50&descAlignY=50&color=gradient"  />
+</div>
